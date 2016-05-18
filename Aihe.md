@@ -7,8 +7,8 @@ Käyttäjät: Pelaaja
 ##Pelaajan toiminnot:
 
     Pelin valinta:
-elaaja voi valita pelin vaikeusasteen pelilaudan koon mukaisesti. Tämä onnistuu, kun Pellaaja valitsee sovitussa rajoissa olevan koon. ( Tämä korjataan myöhemmin luvuilla.)
+Pelaaja valitsee pelin vaikeusasteen pelilaudan koon mukaisesti. Tämä onnistuu, kun Pellaaja valitsee sovitussa rajoissa olevan koon. ( Tämä korjataan myöhemmin luvuilla.)
 
     Pelaaminen:
-Pelaaja antaa pelilaudalle valitsemansa ruudun koordinaatit ja valitsemansa arvauksen ruudun sisällöstä. Mikäli miinattomaksi arvatussa ruudussa sijaitee miina peli päättyy häviöön. Muuten peli jatkuu, kunnes Pelaaja on määritellyt miinojen oikeat paikat.
+Pelaaja antaa pelilaudalle valitsemansa ruudun koordinaatit ja valitsemansa arvauksen ruudun sisällöstä. Mikäli miinattomaksi arvatussa ruudussa sijaitee miina peli päättyy häviöön. Peli jatkuu, kunnes Pelaaja on määritellyt miinojen oikeat paikat.
 
