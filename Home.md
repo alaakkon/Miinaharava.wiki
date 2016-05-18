@@ -2,5 +2,5 @@
 Päivä | Tunnit | Kuvaus
 --------------- | ----- | ------
 17.05.2016 | 5h | Aiheen suunnittelua ja pelilaudan luomista
-17.05.2016 | 1h | Aiheen suunnittelua, git,tuntikirjanpidon luominen
+18.05.2016 | 2h | Suunnittelua,mavenointia, git,tuntikirjanpidon luominen
 
